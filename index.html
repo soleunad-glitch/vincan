@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#2a0d17">
+<meta name="description" content="VINCAN 박솔은, AI VFX 아티스트이자 비주얼 콘텐츠 크리에이터의 작업 아카이브.">
+<title>VINCAN — AI VFX Archive</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,500;1,600;1,700&family=Courier+Prime:wght@400;700&family=Gowun+Batang:wght@400;700&family=Herr+Von+Muellerhoff&display=swap">
+<link rel="stylesheet" href="./style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="clip" viewBox="0 0 26 78"><path d="M9 14v44a6 6 0 0 0 12 0V10a8 8 0 0 0-16 0v52a10 10 0 0 0 20 0V22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+  <symbol id="binder" viewBox="0 0 90 74"><path d="M27 44 20 6h50l-7 38" fill="none" stroke="#c9ccce" stroke-width="3.4" stroke-linejoin="round"/><path d="M8 40h74l-6 32H14z" fill="#151213"/><path d="M8 40h74l-2 7H10z" fill="#3a3436"/></symbol>
+</svg>
+
+<header class="top" id="top-bar">
+  <a class="brand" href="#top">Vincan</a>
+  <nav>
+    <a href="#index">Works</a>
+    <a href="#about">Profile</a>
+    <a href="https://www.instagram.com/from.vincan/" target="_blank" rel="noopener">Instagram</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+<!-- HERO : collector's desk -->
+<section class="hero">
+  <p class="hero-top">An AI VFX archive for visual collectors</p>
+  <div class="hero-copy">
+    <h1>아티스트의 메시지를<br>더 멀리, 더 선명하게.</h1>
+    <p>아티스트가 전하는 메시지와 세계관을 읽고, AI VFX로 그 힘을 극대화합니다. 원본의 인물과 안무를 지키는 부분 VFX부터 풀 AI 뮤직비디오까지 기획하고 만듭니다.</p>
+  </div>
+
+  <div class="stage" aria-hidden="true">
+    <div class="obj doc" style="--r:5deg;--d:.15s">
+      <svg class="bclip"><use href="#binder"/></svg>
+      <div class="doc-head"><span>Selected works</span><span>2026</span></div>
+      <img src="./media/dawn-main-key.jpg" alt="">
+      <dl>
+        <div><dt>작업</dt><dd>아카이브 8편</dd></div>
+        <div><dt>수상</dt><dd>Kling AI NextGen 2026 Grand Award</dd></div>
+        <div><dt>최고 조회</dt><dd>NEON 릴스 134.7만</dd></div>
+      </dl>
+    </div>
+    <div class="obj env" style="--r:-13deg;--d:.35s">
+      <div class="stamp-post"><img src="./media/cortis-pose.webp" alt=""></div>
+      <div class="postmark">VINCAN<br>SEOUL<br>2026</div>
+    </div>
+    <div class="obj env-s" style="--r:11deg;--d:.5s"><div class="flap"></div></div>
+    <div class="obj cam" style="--r:-7deg;--d:.65s">
+      <span class="cam-lens"></span>
+      <span class="cam-dial"><i>AI</i><i>VFX</i></span>
+      <span class="cam-brand">VINCAN&nbsp;DIGITAL</span>
+      <div class="cam-screen"><video src="./media/neon-full.mp4" poster="./media/neon-full.jpg" muted loop autoplay playsinline preload="metadata"></video></div>
+      <span class="cam-power">POWER <b></b></span>
+      <span class="cam-btns"><i></i><i></i></span>
+    </div>
+    <svg class="obj loose-clip" style="--r:-28deg;--d:.8s"><use href="#clip"/></svg>
+  </div>
+
+  <div class="sig-wrap">
+    <p class="sig">Vincan</p>
+    <p class="sig-sub">AI VFX &amp; visual content by 박솔은</p>
+  </div>
+
+  <nav class="tabs" aria-label="섹션 바로가기">
+    <a href="#index">Works &amp; films</a>
+    <a href="#about">Profile file</a>
+    <a href="#contact">Letters</a>
+    <a href="https://www.instagram.com/from.vincan/" target="_blank" rel="noopener">@from.vincan</a>
+  </nav>
+</section>
+
+<!-- INDEX : elevator panel on a manila folder -->
+<section class="index" id="index">
+  <div class="index-copy">
+    <p class="script-dark">Archive</p>
+    <h2>어느 세계로<br>가볼까요?</h2>
+    <p>층 버튼을 누르면 그 작품의 파일 폴더로 바로 내려갑니다. 폴더 안에서 영상을 재생하고, 봉투 속 사진을 꺼내 제작 과정을 볼 수 있어요.</p>
+    <p class="floor-now">현재 층 <b id="floor-now">—</b></p>
+  </div>
+  <div class="panel">
+    <span class="rivet"></span><span class="rivet"></span><span class="rivet"></span><span class="rivet"></span>
+    <div class="plate"><b>VINCAN</b><small>Visual archive, selected works</small></div>
+    <div class="led" id="led">SELECT A FLOOR</div>
+    <div class="floors" id="floors"></div>
+    <div class="panel-foot"><span>◀▶</span><span class="v">V</span><span>▶◀</span></div>
+  </div>
+</section>
+
+<!-- FOLDERS -->
+<div class="folders" id="folders"></div>
+
+<!-- PROFILE -->
+<section class="about" id="about">
+  <div class="badge-col">
+    <div class="swing" id="swing">
+      <div class="strap"><span>VINCAN VINCAN VINCAN VINCAN VINCAN</span></div>
+      <div class="clasp"></div>
+      <div class="holder">
+        <div class="idcard">
+          <div class="id-head"><b>VINCAN</b><small>Visual archive<br>staff only</small></div>
+          <img src="./media/portrait-park-sol-eun.jpg" alt="AI VFX 아티스트 박솔은의 흑백 인물 사진">
+          <div class="id-body">
+            <span class="barcode"></span>
+            <div>
+              <small>Name</small><b>박솔은 PARK SOL EUN</b>
+              <small>Position</small><b>AI VFX ARTIST</b>
+              <p class="id-sig">Vincan</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="about-copy">
+    <p class="script">Profile</p>
+    <h2>VINCAN 박솔은</h2>
+    <p class="about-sub">AI VFX Artist, Visual Content Creator</p>
+    <p class="about-lead">음악과 아티스트의 세계관을 독창적인 시각 언어로 재해석합니다. 원본의 인물과 안무, 카메라 움직임을 제어하는 부분 AI VFX부터 풀 AI 영상까지 기획하고 제작합니다.</p>
+    <div class="cards">
+      <details class="card" open>
+        <summary>학력과 소속</summary>
+        <div class="card-in">
+          <p><b>건국대학교 예술디자인대학 영상학과</b><em>2024 – 현재, 재학</em>AI VFX Artist VINCAN(빈칸)으로 활동</p>
+        </div>
+      </details>
+      <details class="card">
+        <summary>활동과 리더십</summary>
+        <div class="card-in">
+          <p><b>VINCAN, AI VFX Artist</b><em>2026 – 현재</em>K-POP 기반 개인 AI VFX 콘텐츠 기획·제작, 노드 기반 합성 워크플로우 구축, 해외 클라이언트 유료 프로젝트, 워크플로우·교육 콘텐츠 제작 및 판매.</p>
+          <p><b>Kling AI ECP</b><em>2026 – 현재</em>Kling AI 크리에이터 활동과 생성형 영상 표현·워크플로우 연구.</p>
+          <p><b>DEFAULT 동아리장</b><em>2026 – 현재</em>건국대학교 영상학과 공식 AI 동아리의 활동·창작 프로젝트·기술 공유 운영.</p>
+          <p><b>건국대학교 영상학과 학생회장</b><em>2026 – 현재</em>학과 행사 기획, 조직 운영, 구성원 커뮤니케이션 및 일정 조율.</p>
+        </div>
+      </details>
+      <details class="card">
+        <summary>수상과 성과</summary>
+        <div class="card-in">
+          <p><b>Kling AI NEXTGEN 2026 대학창작 챌린지</b><em>2026.07, 뮤직비디오 부문 Grand Award</em>수상작 BARIDEGI. 팀 리더로서 제작을 이끌고 AI 영상 연출과 후반 작업을 담당했습니다.</p>
+          <p><b>NEON AI VFX</b><em>2026, Instagram 조회수 130만 회 이상</em>작품 릴스 134.7만 조회, 워크플로우 공유 게시물 6.4만 조회와 반응 1,618건.</p>
+        </div>
+      </details>
+      <details class="card">
+        <summary>교육</summary>
+        <div class="card-in">
+          <p><b>AI CLASS – AFX Master Course</b><em>아이뉴스24, 2026.10.01 – 2026.10.22, 수료</em>생성형 AI 영상 제작, AI VFX와 합성 워크플로우 교육 이수.</p>
+        </div>
+      </details>
+      <details class="card">
+        <summary>제작 도구와 역량</summary>
+        <div class="card-in">
+          <p><b>생성형 AI</b>Kling AI, Higgsfield, ComfyUI, Beeble, Midjourney, Runway, Seedance</p>
+          <p><b>3D</b>Autodesk Maya, Cinema 4D</p>
+          <p><b>후반·디자인</b>Adobe After Effects, Premiere Pro, Photoshop, Illustrator</p>
+          <p><b>AI VFX 제작 역량</b>부분 VFX, 배경·오브젝트 변환, 알파 매트 합성, 인물·안무 일관성 제어, Depth·Pose·Line Art, 카메라 모션 제어, 풀 AI 뮤직비디오 제작.</p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT : envelope -->
+<section class="contact" id="contact">
+  <div class="envelope">
+    <div class="e-back"><div class="e-flap"></div></div>
+    <div class="letter">
+      <p class="l-script">Let's make another world</p>
+      <p class="l-ko">작업 의뢰와 협업 제안은 메일로 보내 주세요.</p>
+      <a class="l-mail" href="mailto:from.vincan@gmail.com">from.vincan@gmail.com</a>
+      <a class="l-ig" href="https://www.instagram.com/from.vincan/" target="_blank" rel="noopener">Instagram @from.vincan</a>
+    </div>
+    <div class="e-front"><p class="e-addr">From. VINCAN 박솔은<br>Seoul, 2026</p><div class="e-stamp"><img src="./media/neon-comparison-01.jpg" alt=""></div></div>
+  </div>
+  <footer>
+    <p>BARIDEGI는 팀 프로젝트입니다. 다른 아티스트의 곡을 기반으로 한 작업은 개인의 비공식 재해석이며, 원 아티스트나 소속사의 공식 콘텐츠가 아닙니다.</p>
+    <p>© 2026 VINCAN 박솔은</p>
+  </footer>
+</section>
+</main>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-bg" data-close></div>
+  <article class="modal-sheet" role="dialog" aria-modal="true" aria-label="제작 노트">
+    <button class="modal-x" type="button" data-close>닫기</button>
+    <div id="modal-body"></div>
+  </article>
+</div>
+
+<div class="doors" id="doors" aria-hidden="true"><div></div><div></div><span id="door-floor">08</span></div>
+
+<script src="./project-data.js"></script>
+<script src="./script.js"></script>
+</body>
+</html>
