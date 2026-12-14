@@ -67,6 +67,7 @@ box.innerHTML = P.map(p => {
           <video src="./media/${p.v}.mp4" poster="./media/${p.po}" muted loop playsinline preload="metadata" aria-label="${d.title} 영상"></video>
         </div>
         <div class="vhint"><button class="snd" type="button">▶ 클릭하면 소리와 함께 재생</button>${p.alt ? `<button class="alt" type="button">${p.alt.a}</button>` : ''}</div>
+        ${p.wide ? `<div class="strip" style="--n:${Math.min(3, d.images.length)}">${d.images.slice(0, 3).map(([f, c]) => `<button class="strip-f" type="button" data-note="${p.id}" aria-label="${c} 제작 노트 열기"><img src="./media/${f}" alt="${c}" loading="lazy"><span>${c}</span></button>`).join('')}</div>` : ''}
       </div></div>
       <div class="leaf-back" aria-hidden="true"><b>VINCAN<br>ARCHIVE</b><span>FLOOR ${p.f} — ${p.name}</span></div>
     </div>
