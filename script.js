@@ -55,7 +55,7 @@ box.innerHTML = P.map(p => {
   const d = D[p.id]; if (!d) return '';
   const [artist, song] = d.title.includes(' / ') ? d.title.split(' / ') : ['', d.title];
   const imgs = d.images.slice(0, 5);
-  const sticker = p.cap ? `<div class="vsticker"><img src="./media/tex/bottlecap.webp" alt=""><span><b>134.7만</b>NEON VIEWS</span></div>`
+  const sticker = p.cap ? `<div class="vsticker"><img src="./media/tex/bottlecap.webp" alt=""><span><b>200만</b>NEON VIEWS</span></div>`
     : p.stamp ? `<div class="stamp-st"><img src="./media/${p.stamp[0]}" alt=""><span>${p.stamp[1]}</span></div>` : '';
   return `<section class="spread${p.wide ? ' wide' : ''}" id="${p.id}">
   <p class="room"><span><b>FLOOR ${p.f}</b> / ROOM ${p.name}</span><span>${p.type}</span></p>
