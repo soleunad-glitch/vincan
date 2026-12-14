@@ -169,6 +169,10 @@ function onScroll() {
 addEventListener('scroll', () => { if (!tick) { tick = true; requestAnimationFrame(onScroll); } }, {passive: true});
 addEventListener('resize', onScroll); onScroll();
 
+/* ---------- badge photo winks (hover on desktop, tap on touch) ---------- */
+const face = document.getElementById('face');
+if (face) face.addEventListener('click', () => { face.classList.add('winking'); clearTimeout(face._t); face._t = setTimeout(() => face.classList.remove('winking'), 1100); });
+
 /* ---------- ID badge swings ---------- */
 const swing = document.getElementById('swing');
 if (swing && !reduce) {
