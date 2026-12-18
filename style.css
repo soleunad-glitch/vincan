@@ -69,7 +69,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .cs-meta div{padding:8px 10px 2px;border-left:1px solid rgba(18,19,20,.4)}
 .cs-meta div:first-child{border-left:0;padding-left:0}
 .cs-meta dt{font:700 10px var(--type)}
-.cs-meta dd{margin:2px 0 0;font:12px/1.4 var(--kot)}
+.cs-meta dd{margin:2px 0 0;font:12px/1.4 var(--kot);overflow-wrap:normal;letter-spacing:-.02em}
 
 .ct-label{margin:12px 0 18px;font:700 12px var(--type);letter-spacing:.06em}
 .ct-list{list-style:none;margin:0;padding:0;width:56%;border-top:1px solid rgba(255,255,255,.35)}
